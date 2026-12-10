@@ -3,7 +3,7 @@
  "package": "extruct",
  "version": "1.0.0",
  "title": "مكتبة extruct للغة APL",
- "description": "مكتبة extruct للغة APL. كلمات عربية للغة APL تلف حزمة extruct.",
+ "description": "استخراج البيانات الوصفية المضمّنة في HTML بأسماء عربية: JSON-LD وقراءة الروابط.",
  "entry": "extruct_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
